@@ -1,0 +1,8 @@
+@use "./styles/base/reset";
+@use "./styles/base/variables";
+@use "./styles/base/typography";
+@use "./styles/base/global";
+
+@use "./layouts/components/Header.module.scss";
+@use "./layouts/components/Navigation.module.scss";
+@use "./layouts/components/Footer.module.scss";
