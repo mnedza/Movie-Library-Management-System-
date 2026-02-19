@@ -1,3 +1,4 @@
+import Button from "../../components/Button";
 import classes from "./Navigation.module.scss";
 
 const Navigation = () => {

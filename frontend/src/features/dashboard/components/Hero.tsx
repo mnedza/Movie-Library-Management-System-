@@ -1,3 +1,4 @@
+import Button from "../../../components/Button";
 import classes from "./Hero.module.scss";
 
 const Hero = () => {
@@ -13,7 +14,7 @@ const Hero = () => {
           at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as
           opposed to using 'Content here, content here', making it look like readable English.
         </p>
-        <button>Watch Now</button>
+        <Button btnClass="secondary" title="Watch now"></Button>
         <div className={`${classes.hero__images}`}>small img 1 small img 2 small img 3</div>
       </div>
       <div className="hero__arrow bounce">

@@ -2,6 +2,7 @@ import Navigation from "./Navigation";
 
 import classes from "./Header.module.scss";
 import Logo from "../../components/Logo";
+import Button from "../../components/Button";
 
 const Header = () => {
   return (
@@ -9,7 +10,7 @@ const Header = () => {
       <div className="header__content wrapper">
         <Logo />
         <Navigation />
-        <button className="primary">Sign In</button>
+        <Button btnClass="primary" title="Sign In" />
       </div>
     </header>
   );
