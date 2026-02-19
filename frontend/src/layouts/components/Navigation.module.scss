@@ -1,16 +1,22 @@
+@use "../../styles/base/variables" as v;
 .nav {
-  color: white;
-  border: 1px solid black;
-  display: flex;
+  color: v.$white;
 
   &__list {
-    gap: 15rem;
-    // display: flex;
-    justify-content: flex-start;
-    align-items: center;
+    gap: 8rem;
+    display: flex;
   }
 
   &__item {
-    // padding: 0 2rem;
+    cursor: pointer;
+    font-size: 1.8rem;
+  }
+
+  a {
+    transition: color 0.3s;
+  }
+
+  a:hover {
+    color: v.$gray;
   }
 }

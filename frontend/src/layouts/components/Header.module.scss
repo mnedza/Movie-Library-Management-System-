@@ -1,31 +1,16 @@
+@use "../../styles/base/variables" as v;
+
 .header {
   width: 100%;
-  min-height: 5rem;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-color: red;
+  position: fixed;
+  z-index: 4;
+  background-color: v.$header-lighter-background;
+  background-color: v.$header-darker-background;
 
   &__content {
-    // width: 100%;
+    height: 10rem;
     display: flex;
     justify-content: space-between;
-    color: white;
-  }
-  &__logoContent {
-    // width: 100%;
-    font-size: 5rem;
-    display: flex;
-    justify-content: center;
     align-items: center;
-    border: 1px solid blue;
-  }
-  &__avatarContent {
-    // width: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border: 1px solid yellow;
   }
 }

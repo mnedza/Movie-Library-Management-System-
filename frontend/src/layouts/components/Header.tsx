@@ -1,18 +1,15 @@
 import Navigation from "./Navigation";
 
 import classes from "./Header.module.scss";
+import Logo from "../../components/Logo";
 
 const Header = () => {
   return (
     <header className={`${classes.header}`}>
-      <div className={`${classes.header__content} wrapper`}>
+      <div className="header__content wrapper">
+        <Logo />
         <Navigation />
-        <div className={`${classes.header__logoContent}`}>
-          <p>Logo</p>
-        </div>
-        <div className={`${classes.header__avatarContent}`}>
-          <p>avatar</p>
-        </div>
+        <button className="primary">Sign In</button>
       </div>
     </header>
   );

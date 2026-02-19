@@ -1,8 +1,61 @@
-body {
+@use "../base/variables" as v;
+
+* {
   font-family: "Montserrat", sans-serif;
+}
+
+body {
   font-size: 1rem;
+}
+
+h1 {
+  font-size: 5.6rem;
 }
 
 li {
   font-size: 2.1rem;
+}
+
+.logo {
+  font-size: 2.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+
+  background:
+    linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+    linear-gradient(85.2deg, #ffea00 -0.87%, #967c1e 105.4%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.primary,
+.secondary {
+  padding: 1.4rem 2.7rem;
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.2rem;
+  background-color: transparent;
+  border-radius: 1rem;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.primary {
+  color: v.$accent;
+  border: 2px solid v.$accent;
+
+  &:hover {
+    color: v.$black;
+    background-color: v.$accent;
+  }
+}
+
+.secondary {
+  color: v.$white;
+  border: 2px solid v.$white;
+  &:hover {
+    color: v.$black;
+    background-color: v.$white;
+  }
 }
