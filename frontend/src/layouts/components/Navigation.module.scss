@@ -5,6 +5,8 @@
   &__list {
     gap: 8rem;
     display: flex;
+    justify-content: center;
+    align-items: center;
   }
 
   &__item {
