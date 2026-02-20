@@ -14,10 +14,11 @@ h1 {
 
 li {
   font-size: 2.1rem;
+  list-style: none;
 }
 
 .logo {
-  font-size: 2.4rem;
+  font-size: 2.7rem;
   font-weight: 700;
   text-transform: uppercase;
   cursor: pointer;
@@ -27,4 +28,10 @@ li {
     linear-gradient(85.2deg, #ffea00 -0.87%, #967c1e 105.4%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+@media (max-width: 992px) {
+  .logo {
+    font-size: 2.4rem;
+  }
 }

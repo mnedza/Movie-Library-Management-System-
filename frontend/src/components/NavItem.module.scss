@@ -1,0 +1,25 @@
+@use "../styles/base/variables" as v;
+
+.navItem {
+  font-size: 1.8rem;
+  color: v.$white;
+  cursor: pointer;
+  a {
+    transition: color 0.3s;
+  }
+  a:hover {
+    color: v.$gray;
+  }
+}
+
+@media (max-width: 1200px) {
+  .navItem {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 445px) {
+  .navItem {
+    gap: 4rem;
+  }
+}

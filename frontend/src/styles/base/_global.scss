@@ -4,3 +4,12 @@
   margin: 0 auto;
   padding: 0 4rem;
 }
+
+@media (max-width: 300px) {
+  .wrapper {
+    width: 100%;
+    max-width: 140rem;
+    margin: 0 auto;
+    padding: 0 0.6rem;
+  }
+}

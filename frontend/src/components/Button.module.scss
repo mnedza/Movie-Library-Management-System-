@@ -54,3 +54,12 @@
     background-color: v.$black;
   }
 }
+
+@media (max-width: 1200px) {
+  .primary,
+  .primary-reversed,
+  .secondary,
+  .secondary-reversed {
+    padding: 1rem 2rem;
+  }
+}

@@ -1,0 +1,22 @@
+// @use "../styles/base/variables" as v;
+
+.navList {
+  gap: 6rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// @media (max-width: 445px) {
+//   .navList {
+//     gap: 4rem;
+//     display: none;
+//   }
+// }
+
+@media (max-width: 1200px) {
+  .navList {
+    gap: 4rem;
+    display: none;
+  }
+}

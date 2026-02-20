@@ -13,4 +13,30 @@
     justify-content: space-between;
     align-items: center;
   }
+
+  &__authButtons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .header {
+    &__authButtons {
+      // display: none;
+      font-size: 11rem;
+    }
+  }
+}
+
+@media (max-width: 450px) {
+  .header {
+    &__authButtons {
+      button {
+        display: none;
+      }
+    }
+  }
 }

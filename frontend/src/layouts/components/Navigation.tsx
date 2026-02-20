@@ -1,23 +1,22 @@
-import classes from "./Navigation.module.scss";
+import NavItem from "../../components/NavItem";
+import NavList from "../../components/NavList";
 
 const Navigation = () => {
   return (
-    <nav className={`${classes.nav}`}>
-      <ul className={`${classes.nav__list}`}>
-        <li className={`${classes.nav__item}`}>
-          <a>movies</a>
-        </li>
-        <li className={`${classes.nav__item}`}>
-          <a>my library</a>
-        </li>
-        <li className={`${classes.nav__item}`}>
-          <a>plan</a>
-        </li>
-        <li className={`${classes.nav__item}`}>
-          <a>blog</a>
-        </li>
-      </ul>
-    </nav>
+    <NavList>
+      <NavItem>
+        <a>movies</a>
+      </NavItem>
+      <NavItem>
+        <a>my library</a>
+      </NavItem>
+      <NavItem>
+        <a>blog</a>
+      </NavItem>
+      <NavItem>
+        <a>pricing</a>
+      </NavItem>
+    </NavList>
   );
 };
 
