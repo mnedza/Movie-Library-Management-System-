@@ -63,3 +63,21 @@
     padding: 1rem 2rem;
   }
 }
+
+@media (max-width: 576px) {
+  .primary,
+  .primary-reversed,
+  .secondary,
+  .secondary-reversed {
+    padding: 0.5rem 1rem;
+  }
+}
+
+@media (max-width: 300px) {
+  .primary,
+  .primary-reversed,
+  .secondary,
+  .secondary-reversed {
+    padding: 0.3rem 0.6rem;
+  }
+}

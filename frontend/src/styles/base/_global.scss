@@ -5,6 +5,21 @@
   padding: 0 4rem;
 }
 
+section {
+  position: relative;
+  padding-top: 10rem;
+}
+
+@media (max-width: 992px) {
+  h1 {
+    font-size: 3.2rem;
+  }
+
+  .wrapper {
+    padding: 0 1rem;
+  }
+}
+
 @media (max-width: 300px) {
   .wrapper {
     width: 100%;

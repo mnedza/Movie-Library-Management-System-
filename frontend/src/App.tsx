@@ -8,8 +8,8 @@ const App = () => {
     <>
       <Header />
       <Hero />
-      <DashboardPage></DashboardPage>
-      <Footer />
+      {/* <DashboardPage></DashboardPage> */}
+      {/* <Footer /> */}
       <br />
       <br />
       <br />
